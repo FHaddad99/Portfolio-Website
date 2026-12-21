@@ -1,66 +1,413 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fadi Haddad — sports analytics, data storytelling, and performance insight.">
-  <title>Fadi Haddad — Sports Analytics</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/portfolio.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fadi Haddad · Sports Scientist &amp; Performance Analyst</title>
+<meta name="claude:search" content="A personal portfolio website for a multi-sport sports scientist. It opens with a professional bio, a small circular portrait and three areas of focus on a deep charcoal band, then featured tracking-data case studies with key figures with a live pitch demo where visitors drag defenders to see suppression above expected and a screenshot of a basketball possession viewer, a grid of other work, an experience timeline, a toolkit and contact links. Charcoal, warm paper and coral, with tall condensed headings.">
+<meta name="description" content="Sports scientist and performance analyst turning tracking and performance data into insight that moves sport forward.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fadi Haddad · Sports Scientist &amp; Performance Analyst">
+<meta property="og:description" content="Sports scientist and performance analyst turning tracking and performance data into insight that moves sport forward.">
+<meta property="og:url" content="https://fhaddad99.github.io/Portfolio-Website/">
+<meta property="og:image" content="https://fhaddad99.github.io/Portfolio-Website/img/fadi.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --deep:#161a20;--deep2:#20262e;--pitch:#0f3b2c;--pitch2:#134a37;--line:#e8f1ea;
+ --bg:light-dark(#f5f3ee,#0c1411);--ink:light-dark(#111614,#eef0ea);--soft:light-dark(#4b524e,#aeb6b0);
+ --card:light-dark(#ffffff,#14201b);--rule:light-dark(#d9d6cc,#26332d);
+ --coral:#ff5b34;--coralInk:light-dark(#c63a17,#ff7a57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Oswald,Impact,"Arial Narrow",sans-serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:clamp(24px,2.6vw,30px);font-weight:500}
+p{margin:0 0 14px;max-width:68ch}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(17px,1.6vw,19px);color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.solid{background:var(--coral);border-color:var(--coral);color:#1a0d08}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--deep);color:var(--line);border-bottom:1px solid #ffffff1f}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding-inline:max(5vw,16px)}
+header .mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+header .mark b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--coral);color:#1a0d08;font:600 16px Oswald,sans-serif}
+header nav{display:flex;gap:4px;flex-wrap:wrap}
+header nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+header nav a:hover{background:#ffffff14}
+@media(max-width:720px){header nav a:not(.k){display:none}}
+
+/* hero */
+.hero{background:var(--deep);color:#eef0ea}
+.hero .kick{font-size:17px;font-weight:600;color:#ff8a6b}
+.hero .wrap{max-width:900px}
+.hero .id{display:flex;align-items:center;gap:clamp(18px,3vw,32px);flex-wrap:wrap}
+.employer{margin-left:auto;width:clamp(64px,8vw,96px);height:auto;border-radius:16px}
+.avatar{width:clamp(104px,14vw,150px);height:clamp(104px,14vw,150px);border-radius:50%;object-fit:cover;object-position:50% 25%;border:4px solid var(--coral);background:#f2f0ee}
+.hero h1{font-size:clamp(44px,6.5vw,76px);text-transform:uppercase}
+.hero .kick{margin:10px 0 0}
+.bio{margin-top:clamp(28px,4vw,44px)}
+.bio .lead{font:500 clamp(26px,3.4vw,38px)/1.15 Oswald,sans-serif;color:#fff;max-width:28ch;margin-bottom:22px}
+.bio p{color:#ffffffcc;font-size:17px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:clamp(36px,5vw,56px)}
+.focus div{border-top:2px solid var(--coral);padding-top:12px}
+.focus b{display:block;font:500 22px/1.1 Oswald,sans-serif;color:#fff;margin-bottom:4px}
+.focus span{font-size:15px;color:#ffffffb3}
+.pl .board{background:var(--pitch2)}
+.board{background:var(--pitch2);border-radius:18px;padding:14px;box-shadow:0 30px 60px -30px #000a}
+.board svg{width:100%;height:auto;display:block;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none}
+.board svg g[data-def]{touch-action:none}
+.board .cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;padding:12px 4px 2px;font-size:14px;color:#ffffffcc}
+.board .cap strong{font:600 22px Oswald,sans-serif;color:#fff}
+.board .cap strong span{color:var(--coral)}
+.key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;font-size:14px;color:#ffffffcc;margin:10px 4px 6px}
+.key span{display:inline-flex;align-items:center;gap:8px}.key i{display:inline-block;width:16px;height:16px}
+.key .ring{border-radius:50%;background:conic-gradient(#e23b2e 0 120deg,#ffd23f 120deg 240deg,#3ddc84 240deg 360deg);-webkit-mask:radial-gradient(circle,transparent 4.5px,#000 5px);mask:radial-gradient(circle,transparent 4.5px,#000 5px)}
+.key .dia{background:#ffd23f;transform:rotate(45deg) scale(.8)}
+.sae{margin:8px 4px 4px;font-size:15px;color:#fff}
+.sae-h,.sae-r{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:10px;padding:6px 8px;border-radius:8px}
+.sae-h{font-size:13px;color:#ffffffaa}
+.sae-r.on{background:#ffffff14}
+.sae-r b{font-weight:600}
+.sae-r .m{color:#3ddc84}.sae-r .d{color:#ffd23f}
+.board .fine{display:block;margin:10px 4px 2px;font-size:13px;color:#ffffffa6}
+
+/* about */
+
+/* featured */
+.feat-head{padding-bottom:clamp(24px,3vw,40px)}.feat-head .lede{margin:12px 0 0}
+.loop{margin:8px 0 32px}.loop video{width:100%;display:block;border-radius:14px;background:#1c1c1c;box-shadow:0 20px 50px -28px #0008}.loop figcaption{margin-top:8px;color:var(--soft);font-size:14px}
+.case.ax .grid{grid-template-columns:1fr}
+.case .sub{font:500 clamp(22px,2.6vw,30px)/1.2 Oswald,sans-serif;margin:-6px 0 22px;max-width:46ch;opacity:.85}
+.case h2{margin:6px 0 14px;max-width:20ch;font-size:clamp(44px,6vw,72px)}
+.case .tag{font-weight:600;color:var(--coralInk)}
+.case .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start;margin-top:8px}
+@media(max-width:860px){.case .grid{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:24px 0}
+.stat{padding:16px;border-radius:12px;background:var(--card)}
+.stat b{display:block;font:600 clamp(30px,3.6vw,42px)/1 Oswald,sans-serif}
+.stat span{font-size:14px;color:var(--soft)}
+.steps{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:baseline;padding:12px 0;border-top:1px solid var(--rule)}
+.steps li b{font:600 22px Oswald,sans-serif;color:var(--coralInk)}
+.shot{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 20px 50px -28px #0008}
+.shot img{width:100%}
+.shot + small{display:block;margin-top:8px;color:var(--soft);font-size:14px}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.pl{background:var(--pitch);color:var(--line)}
+.pl .stat{background:#ffffff12}.pl .stat span,.pl .lede{color:#ffffffbf}
+.pl .tag{color:#ff8a6b}.pl .steps li{border-color:#ffffff26}.pl .steps li b{color:#ff8a6b}
+.bars{display:grid;gap:12px;margin:22px 0}
+.bar{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 52px;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;border-radius:4px;background:var(--rule)}
+.bar i.hot{background:var(--coral)}
+.bar em{font-style:normal;font-weight:600;text-align:right}
+
+/* more work */
+.work .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:18px;margin-top:32px}
+.card{display:flex;flex-direction:column;background:var(--card);border-radius:16px;overflow:hidden;text-decoration:none;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .pic{aspect-ratio:16/10;background:var(--pitch);overflow:hidden;display:grid;place-items:center}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .pic.type{color:var(--line);font:600 clamp(40px,5vw,60px)/1 Oswald,sans-serif;text-transform:uppercase;padding:20px;text-align:center}
+.card .pic.coral{background:var(--coral);color:#1a0d08}
+.card .pic.paper{background:#e9e4d6;color:#111614}
+.card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .kind{font-size:14px;color:var(--coralInk);font-weight:600}
+.card p{color:var(--soft);font-size:15px;margin:0}
+.card .foot{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}.card .go{font-weight:600;font-size:15px}.card time{font-size:14px;color:var(--soft)}
+.links{align-items:center}.pub{text-align:right;font-size:14px;opacity:.75;margin:24px 0 0;max-width:none}
+
+/* experience */
+.xp .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,3vw,40px)}
+.xp .tl,.xp .hl{max-width:900px}
+@media(max-width:860px){.xp .wrap{grid-template-columns:1fr}}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--ink)}
+.tl li{position:relative;padding:0 0 30px 28px;display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:20px;align-items:start}
+.tl .logo{width:64px;height:64px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--rule)}
+.tl .logo.fill{object-fit:cover}
+.tl .mono{display:grid;place-items:center;background:var(--deep);color:#fff;font:600 22px Oswald,sans-serif}
+.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+.tl li.now::before{background:var(--coral);border-color:var(--coral)}
+.tl .when{font-size:14px;color:var(--soft);font-weight:600}
+.tl h3{margin:2px 0 6px}
+.tl .org{font-weight:600;margin-bottom:6px}
+.tl p{color:var(--soft);margin:0}
+.hl{list-style:none;margin:0;padding:0;display:grid;gap:10px}.hl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding-top:10px;border-top:1px solid var(--rule)}.hl b{color:var(--coralInk)}
+
+/* toolkit */
+.kit{background:var(--card)}
+.kit .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:28px;margin-top:28px}
+.kit h3{font-size:22px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{padding:6px 12px;border-radius:999px;background:var(--bg);font-size:15px}
+
+/* contact */
+.contact{background:var(--coral);color:#1a0d08}
+.contact h2{font-size:clamp(44px,7vw,88px);text-transform:uppercase;max-width:14ch}
+.contact .mail{display:inline-block;font:600 clamp(20px,2.6vw,30px) Inter,sans-serif;margin:22px 0;text-decoration-thickness:2px;text-underline-offset:6px;overflow-wrap:anywhere}
+.contact .row{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn{border-color:#1a0d08}
+footer{background:var(--deep);color:#ffffffbf;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px max(5vw,16px)}
+@media(max-width:600px){.hero .id{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px}.hero .id .avatar{grid-area:1/1}.hero .id .employer{grid-area:1/2;align-self:center}.hero .id>div{grid-column:1/-1}}
+@media(min-width:1700px){.wrap{max-width:1400px}body{font-size:17px}.hero .wrap{max-width:1000px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="#top" aria-label="Fadi Haddad home"><span>FH</span><b>FADI HADDAD</b></a>
-    <nav><a href="#work">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-    <a class="availability" href="mailto:fadih3940@gmail.com"><i></i> Available for work</a>
-  </header>
+<header><div class="wrap">
+ <a class="mark" href="#top"><b>FH</b><span>Fadi Haddad</span></a>
+ <nav aria-label="Sections"><a href="#about">About</a><a class="k" href="#work">Work</a><a href="#experience">Experience</a><a class="k" href="#contact">Contact</a></nav>
+</div></header>
 
-  <main id="top">
-    <section class="hero">
-      <p class="kicker">Independent sports analyst <span>•</span> Toronto, Canada</p>
-      <h1>Sports<br><em>intelligence</em><br>with an edge.</h1>
-      <div class="hero-bottom">
-        <p>I turn data, game film, and curiosity into useful stories about sport.</p>
-        <a class="round-link" href="#work" aria-label="View selected work">↓</a>
-      </div>
-      <div class="hero-stats" aria-hidden="true"><span>01</span><span>Data / Sport / Story</span><span>2026</span></div>
-    </section>
+<main id="top">
+<section class="hero band" id="about"><div class="wrap">
+ <div class="id">
+  <img class="avatar" src="img/fadi.jpg" alt="Portrait of Fadi Haddad" width="400" height="400">
+  <div>
+   <h1>Fadi Haddad</h1>
+   <p class="kick">Sports scientist · Performance Analyst at Canada Basketball · Toronto</p>
+  </div>
+  <img class="employer" src="img/logo-canada-basketball.png" alt="Canada Basketball, current employer" width="100" height="100">
+ </div>
+ <div class="bio">
+  <p class="lead">Sports have given me so much. My mission is to move them forward.</p>
+  <p>I'm a sports scientist and performance analyst, currently working with Canada Basketball. I've lived the game from every side: as an athlete, a coach, a match official and an analyst. Each role shows a different layer of what's really happening in a game, and together they shape the questions I ask and answer.</p>
+  <p>I want to find key breakthroughs that carry professional sports into its next evolution, by solving the problems and overcoming the limitations that still exist at the highest levels of the game. I'm also a perfectionist: before an insight leaves my desk, I make sure the data is telling the right story and that it holds up through rigorous scientific testing.</p>
+  <div class="cta"><a class="btn solid" href="#work">See the work</a><a class="btn" href="#contact">Get in touch</a></div>
+ </div>
+ <div class="focus">
+  <div><b>Performance modelling</b><span>Accurate, well-calibrated models from player tracking, built to minimise error</span></div>
+  <div><b>Rigorous validation</b><span>Preregistered tests, held-out games, honest limits</span></div>
+  <div><b>Practical tools</b><span>Built for staff to actually use day to day, not to sit in a report</span></div>
+ </div>
+</div></section>
 
-    <section class="ticker" aria-hidden="true"><div>FOOTBALL ANALYTICS <b>✦</b> BASKETBALL ANALYTICS <b>✦</b> PERFORMANCE INSIGHT <b>✦</b> DATA STORYTELLING <b>✦</b></div></section>
+<section id="work">
+ <div class="band feat-head"><div class="wrap">
+  <h2>Featured projects</h2>
+  <p class="lede">Two tracking-data research projects, one in football and one in basketball, each built from raw data to a working tool.</p>
+ </div></div>
+ <article class="case pl band"><div class="wrap">
+  <span class="tag">Football tracking · A-League Men 2024–25 · Analytics Cup 2.0</span>
+  <h2>PressLens</h2>
+  <p class="sub">Measures the passing options defenders take away</p>
+  <div class="grid">
+   <div>
+    <p class="lede">Defenders shape a possession long before a tackle or interception. Using 20 A-League matches from the 2024–25 season, PressLens builds every eligible passing route frame by frame, checks which ones a defender can physically reach, and shares the credit among the defenders who closed them.</p>
+    <ol class="steps">
+     <li><b>APP</b><span>Actual Pressing Points: the restriction a defender actually produced.</span></li>
+     <li><b>EPP</b><span>Expected Pressing Points: what the situation predicted they would produce.</span></li>
+     <li><b>SAE</b><span>Suppression Above Expected: the gap between the two.</span></li>
+    </ol>
+    <div class="stats">
+     <div class="stat"><b>28,316</b><span>qualified frames in held-out matches</span></div>
+     <div class="stat"><b>0.81</b><span>player ranking agreement across valuations</span></div>
+     <div class="stat"><b>20</b><span>matches in the app's catalogue</span></div>
+    </div>
+    <p>A Python and C++17 engine feeds a Match Viewer, Player Analytics and Team Analytics, with both valuation frameworks visible side by side.</p>
+    <div class="links"><a class="btn solid" href="https://fhaddad99.github.io/PressLens-App/">Open the live app</a><a class="btn" href="https://github.com/FHaddad99/PressLens">View on GitHub</a></div>
+   </div>
+   <div>
+ <figure class="board" style="margin:0">
+  <svg id="pitch" viewBox="0 0 600 400" role="img" aria-label="Interactive half pitch: white attackers, numbered coral defenders, passing lanes from the ball carrier, a green ring for each defender's mechanical suppression and a yellow diamond for danger-weighted suppression.">
+   <g fill="none" stroke="#ffffff59" stroke-width="2">
+    <rect x="10" y="10" width="580" height="380" rx="2"/>
+    <path d="M590 95 H500 V305 H590"/><path d="M590 150 H560 V250 H590"/>
+    <path d="M500 165 A45 45 0 0 0 500 235"/>
+    <circle cx="10" cy="200" r="70"/>
+   </g>
+   <circle cx="545" cy="200" r="3" fill="#ffffff80"/>
+   <g id="lanes"></g><g id="reach"></g><g id="marks"></g><g id="dots"></g>
+  </svg>
+  <figcaption class="cap"><strong>Open options: <span id="open">0</span> of <span id="tot">5</span></strong><span>Drag a coral defender toward a lane.</span></figcaption>
+  <p class="key"><span><i class="ring"></i>Ring: mechanical suppression, red low to green high</span><span><i class="dia"></i>Diamond: danger-weighted, rises and grows as it increases</span></p>
+  <div class="sae" role="table" aria-label="Suppression above expected per defender">
+   <div class="sae-h" role="row"><span role="columnheader">Defender</span><span role="columnheader">Mechanical SAE</span><span role="columnheader">Danger SAE</span></div>
+   <div id="sae"></div>
+  </div>
+  <small class="fine">Simplified illustration: reach is a fixed radius and the expectation uses made-up coefficients, not the fitted PressLens model. Credit for a lane closed by two defenders is split between them.</small>
+ </figure>
+   </div>
+  </div>
+  <p class="pub"><time>Published Dec 2026</time></p>
+ </div></article>
 
-    <section class="intro" id="about">
-      <p class="section-label">01 / Approach</p>
-      <div class="intro-copy"><h2>The game moves fast.<br>Insight should move <em>faster.</em></h2><p>I use analytics to uncover the patterns that matter — translating complex data into clean, compelling work for people who care about the game.</p></div>
-    </section>
+ <article class="case ax band"><div class="wrap">
+  <span class="tag">Basketball tracking · Liga ACB 2025–26 · Analytics Cup 2.0</span>
+  <h2>AdvantageX</h2>
+  <p class="sub">Credits every attacker with the value they add, moment by moment</p>
+  <figure class="loop">
+   <video id="axv" src="img/advantagex-loop.mp4" poster="img/advantagex-poster.jpg" autoplay muted loop playsinline aria-label="AdvantageX viewer replaying a half-court possession between Dreamland Gran Canaria and Bitci Baskonia, with value added per attacker updating over time"></video>
+   <figcaption>A real possession replayed in the AdvantageX viewer: players move on the court while each attacker's value added builds up over the possession.</figcaption>
+  </figure>
+  <div class="grid">
+   <div>
+    <p class="lede">Using SkillCorner tracking from ten ACB games, AdvantageX detects when a half-court offence gets an edge, times how fast the defence takes it back, and credits each attacker for the value their movement, spacing, dribbling and passing add.</p>
+    
+    <div class="stats">
+     <div class="stat"><b>10 / 10</b><span>held-out games improved by the value added model</span></div>
+     <div class="stat"><b>49%</b><span>of second-to-second change explained by movement alone</span></div>
+     <div class="stat"><b>60</b><span>real possessions replayable in the viewer</span></div>
+    </div>
+    <p style="font-weight:600;margin-bottom:0">How much second-to-second change the model explains on unseen games</p>
+    <div class="bars">
+     <div class="bar"><span>Value added model</span><i class="hot" style="width:58%"></i><em>0.58</em></div>
+     <div class="bar"><span>Game situation alone</span><i style="width:13%"></i><em>0.13</em></div>
+    </div>
+    <p>Every test was preregistered and scored leave-one-game-out. Results that didn't hold up, like player ratings below the reliability bar, were withheld rather than published.</p>
+    <div class="links"><a class="btn solid" href="https://fhaddad99.github.io/AdvantageX-App/">Open the live viewer</a><a class="btn" href="https://github.com/FHaddad99/AdvantageX-AnalyticsCup">View on GitHub</a></div>
+   </div>
 
-    <section class="work" id="work">
-      <div class="work-header"><p class="section-label">02 / Selected work</p><p>Four projects across football, basketball, modelling, and data storytelling.</p></div>
-      <div class="projects">
-        <article class="project project-lead">
-          <a class="project-visual visual-sil" href="https://soccerinsightslab.com" target="_blank" rel="noreferrer"><span class="visual-title">Soccer<br>Insights<br>Lab<span>.</span></span><span class="open">↗</span></a>
-          <div class="project-info"><p class="project-number">01</p><div><p class="project-type">Football / Platform</p><h3><a href="https://soccerinsightslab.com" target="_blank" rel="noreferrer">Soccer Insights Lab</a></h3></div><p class="project-description">A home for football analysis, data-led perspectives, and insight from the game.</p></div>
-        </article>
-        <article class="project">
-          <a class="project-visual visual-aj" href="https://fhaddad99.github.io/My_Player_Profile/A.J._Lawson/" target="_blank" rel="noreferrer"><span class="jersey">0</span><span class="open">↗</span></a>
-          <div class="project-info"><p class="project-number">02</p><div><p class="project-type">Basketball / Player profile</p><h3><a href="https://fhaddad99.github.io/My_Player_Profile/A.J._Lawson/" target="_blank" rel="noreferrer">A.J. Lawson</a></h3></div><p class="project-description">An interactive look at the game of Canadian guard A.J. Lawson.</p></div>
-        </article>
-        <article class="project">
-          <a class="project-visual visual-pitch" href="https://medium.com/@fadih3940/building-a-pitch-control-model-for-statsbomb-event-data-e0fbe50cac97" target="_blank" rel="noreferrer"><img src="images/thumbs/Messi_Pass_vs_Croatia.jpg" alt="Lionel Messi playing football for Argentina"><span class="pitch-circle one"></span><span class="pitch-circle two"></span><span class="open">↗</span></a>
-          <div class="project-info"><p class="project-number">03</p><div><p class="project-type">Football / Modelling</p><h3><a href="https://medium.com/@fadih3940/building-a-pitch-control-model-for-statsbomb-event-data-e0fbe50cac97" target="_blank" rel="noreferrer">Pitch Control</a></h3></div><p class="project-description">A pitch control model for StatsBomb 360 event data.</p></div>
-        </article>
-        <article class="project project-leicester">
-          <a class="project-visual visual-leicester" href="images/2015-16 Leicester City Complete Analysis.pdf" target="_blank" rel="noreferrer"><img src="images/thumbs/Leicester City Champions.jpg" alt="Leicester City celebrating their Premier League title"><span class="open">↗</span></a>
-          <div class="project-info"><p class="project-number">04</p><div><p class="project-type">Football / Analysis</p><h3><a href="images/2015-16 Leicester City Complete Analysis.pdf" target="_blank" rel="noreferrer">The Impossible Season</a></h3></div><p class="project-description">A data-led look at Leicester City's historic 2015–16 title run.</p></div>
-        </article>
-      </div>
-    </section>
+  </div>
+  <p class="pub"><time>Published Dec 2026</time></p>
+ </div></article>
 
-    <section class="expertise"><p class="section-label">03 / Expertise</p><div class="expertise-list"><div><span>01</span><h3>Performance<br>analysis</h3></div><div><span>02</span><h3>Data<br>visualisation</h3></div><div><span>03</span><h3>Sports<br>storytelling</h3></div></div></section>
+ <div class="work band" style="padding-top:0"><div class="wrap">
+  <h2>More work</h2>
+  <div class="cards" id="cards"></div>
+ </div></div>
+</section>
 
-    <section class="contact" id="contact"><p class="section-label">04 / Contact</p><h2>Have a question<br>worth <em>exploring?</em></h2><a class="email" href="mailto:fadih3940@gmail.com">fadih3940@gmail.com <span>↗</span></a><div class="socials"><a href="https://www.linkedin.com/in/fadi-haddad-925741147/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/FHaddad99" target="_blank" rel="noreferrer">GitHub</a><a href="https://twitter.com/Fadi_Haddad17" target="_blank" rel="noreferrer">X / Twitter</a></div></section>
-  </main>
-  <footer><span>© 2026 Fadi Haddad</span><span>Built for the love of sport.</span></footer>
+<section class="xp band" id="experience" style="background:var(--card)"><div class="wrap">
+ <div>
+  <h2>Experience</h2>
+  <p class="lede" style="margin-top:16px">From the touchline as a coach and match official to the bench as a statistician and analyst.</p>
+ </div>
+ <div>
+  <ol class="tl" id="tl"></ol>
+  <h3 style="margin:8px 0 12px">Also</h3>
+  <ul class="hl" id="hl"></ul>
+ </div>
+</div></section>
+
+<section class="kit band"><div class="wrap">
+ <h2>Toolkit</h2>
+ <div class="groups" id="kit"></div>
+</div></section>
+
+<section class="contact band" id="contact"><div class="wrap">
+ <h2>Let's talk about the game.</h2>
+ <a class="mail" href="mailto:fadih3940@gmail.com">fadih3940@gmail.com</a>
+ <div class="row">
+  <a class="btn" href="https://www.linkedin.com/in/haddadf">LinkedIn</a>
+  <a class="btn" href="https://github.com/FHaddad99">GitHub</a>
+  <a class="btn" href="https://twitter.com/Fadi_Haddad17">X</a>
+  <a class="btn" href="https://medium.com/@fadih3940">Medium</a>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Fadi Haddad</span><span>Built for the love of the game.</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const cards=[
+ {kind:'Football · Major League Soccer',t:'Soccer Insights Lab',d:'An interactive platform covering Major League Soccer, with team and player dashboards and data-led analysis built for fans and analysts.',img:'img/soccer-insights-lab.jpg',alt:'Soccer Insights Lab logo on dark green',dt:'Jul 2026',u:'https://soccerinsightslab.com',go:'Visit the site'},
+ {kind:'Basketball · Player profile',t:'A.J. Lawson',d:'A profile of the Canadian guard, whom I worked with at Raptors 905: NBA and G League efficiency, shot density and radar comparisons with similar wings.',img:'img/aj-card.jpg',alt:'A.J. Lawson player profile card with Raptors logo, Canadian flag and bio details',dt:'Apr 2026',u:'https://fhaddad99.github.io/My_Player_Profile/A.J._Lawson/',go:'Open profile'},
+ {kind:'Football · Modelling',t:'Pitch control for StatsBomb 360',d:"A pitch control model built on freeze-frame event data, shown here on Cucurella's Euro 2024 winning assist to Oyarzabal and written up step by step on Medium.",img:'img/pitch-control.jpg',alt:"Pitch control map for Cucurella's Euro 2024 winning assist to Oyarzabal",dt:'Oct 2024',u:'https://medium.com/@fadih3940/building-a-pitch-control-model-for-statsbomb-event-data-e0fbe50cac97',go:'Read the article'},
+ {kind:'Football · Analysis',t:'The impossible season',d:"A data-led look at how Leicester City won the 2015–16 Premier League at 5000-to-1.",img:'img/leicester.jpg',alt:'Leicester City players celebrating the title',dt:'Jul 2023',u:'https://fhaddad99.github.io/Portfolio-Website/images/2015-16%20Leicester%20City%20Complete%20Analysis.pdf',go:'Read the report'}
+];
+document.getElementById('cards').innerHTML=cards.map(c=>`<a class="card" href="${esc(c.u)}">
+ <div class="pic ${c.img?'':'type '+(c.cls||'')}">${c.img?`<img src="${esc(c.img)}" alt="${esc(c.alt)}" loading="lazy">`:esc(c.type)}</div>
+ <div class="body"><span class="kind">${esc(c.kind)}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><div class="foot"><span class="go">${esc(c.go)} ↗</span><time>${esc(c.dt)}</time></div></div></a>`).join('');
+
+const tl=[
+ {now:1,lg:'canada-basketball',w:'Sep 2025 to now',t:'Performance Analyst',o:'Canada Basketball',s:'Basketball',d:'Performance analysis for Canada Basketball.'},
+ {lg:'raptors-905',fill:1,w:'Nov 2023 to Sep 2026',t:'Team Attendant and Statistician',o:'Raptors 905 (NBA G League)',s:'Basketball',d:'Built advanced statistical reports that supported the coaching staff on player development and tactics.'},
+ {now:1,w:'Jul 2023 to now',t:'Football Analyst',o:'Freelance',s:'Football',d:'Independent football analysis and tooling in Python, including web scraping, data pipelines and Soccer Insights Lab.'},
+ {now:1,lg:'ontario-soccer',w:'Apr 2023 to now',t:'Match Official',o:'Ontario Soccer',s:'Football',d:'2024 Erin Mills Soccer Club Match Official of the Year. Selected for the 2025 Top Rated Series Showcase Finals.'},
+ {lg:'royal-york-fc',w:'Sep 2022 to Nov 2023',t:'Match Analyst and Technical Football Coach',o:'Royal York Football Club',s:'Football',d:'Match analysis and technical coaching.'}
+];
+const hl=[
+ ['Judge','Syracuse University Sport Analytics Competition, basketball, 2026'],
+ ['Competitor','SkillCorner × PySport Analytics Cup 2.0, football and basketball, 2026']
+];
+document.getElementById('hl').innerHTML=hl.map(([r,t])=>`<li><b>${esc(r)}</b><span>${esc(t)}</span></li>`).join('');
+document.getElementById('tl').innerHTML=tl.map(x=>`<li class="${x.now?'now':''}"><div><div class="when">${esc(x.w)} · ${esc(x.s)}</div><h3>${esc(x.t)}</h3><div class="org">${esc(x.o)}</div><p>${esc(x.d)}</p></div>${x.lg?`<img class="logo${x.fill?' fill':''}" src="img/logo-${esc(x.lg)}.png" alt="${esc(x.o)} logo" loading="lazy">`:'<span class="logo mono" aria-hidden="true">FH</span>'}</li>`).join('');
+
+const kit=[
+ ['Performance analysis',['Hudl Sportscode','Synergy Sports']],
+ ['Languages',['Python','SQL','C++17','JavaScript','HTML and CSS']],
+ ['Analysis',['pandas','NumPy','SciPy','scikit-learn','Jupyter']],
+ ['Visualisation',['matplotlib','mplsoccer','D3','Power BI','Tableau']],
+ ['Sports data',['SkillCorner tracking','StatsBomb events and 360','FBref','NBA and G League stats']]
+];
+document.getElementById('kit').innerHTML=kit.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul class="chips">${l.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('axv');v.removeAttribute('autoplay');v.controls=true;v.pause()}
+/* PressLens demo */
+const NS='http://www.w3.org/2000/svg';
+const mk=(tag,a,parent)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);parent.appendChild(e);return e};
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
+const toSvg=(svg,e,w,h)=>{const r=svg.getBoundingClientRect();return{x:(e.clientX-r.left)*w/r.width,y:(e.clientY-r.top)*h/r.height}};
+{
+const svg=document.getElementById('pitch');
+const lanesG=document.getElementById('lanes'),reachG=document.getElementById('reach'),marksG=document.getElementById('marks'),dotsG=document.getElementById('dots');
+const R=34;
+const att=[{x:250,y:200,ball:1},{x:390,y:90},{x:430,y:200},{x:380,y:320},{x:520,y:140},{x:520,y:270}];
+const def=[{x:330,y:140,n:4},{x:470,y:230,n:5},{x:330,y:270,n:6},{x:555,y:200,n:2},{x:420,y:130,n:8}];
+att.forEach((p,i)=>{p.bx=p.x;p.by=p.y;p.ph=i*1.7});
+def.forEach((p,i)=>{p.bx=p.x;p.by=p.y;p.ph=i*2.3+1;p.m=0;p.d=0});
+const lanes=att.slice(1).map(()=>mk('line',{'stroke-linecap':'round'},lanesG));
+const reach=def.map(()=>mk('circle',{r:R,fill:'#ff5b3414',stroke:'#ff5b3440','stroke-width':1},reachG));
+const dias=def.map(()=>mk('polygon',{fill:'#ffd23f',stroke:'#1a0d08','stroke-width':1.5},marksG));
+const rings=def.map(()=>mk('circle',{fill:'none','stroke-width':4,r:19},marksG));
+const aDots=att.map(p=>mk('circle',{r:p.ball?12:10,fill:'#fff',stroke:p.ball?'#ff5b34':'none','stroke-width':4},dotsG));
+const dG=def.map(p=>{const g=mk('g',{style:'cursor:grab','data-def':''},dotsG);mk('circle',{r:26,fill:'transparent'},g);mk('circle',{r:12,fill:'#ff5b34',stroke:'#1a0d08','stroke-width':2},g);const t=mk('text',{'text-anchor':'middle',dy:'4.5','font-size':13,'font-weight':700,fill:'#1a0d08','font-family':'Inter,sans-serif'},g);t.textContent=p.n;return g});
+document.getElementById('tot').textContent=lanes.length;
+const saeEl=document.getElementById('sae');
+const segDist=(p,a,b)=>{const dx=b.x-a.x,dy=b.y-a.y,l=dx*dx+dy*dy,t=clamp(((p.x-a.x)*dx+(p.y-a.y)*dy)/l,0,1);return Math.hypot(p.x-a.x-t*dx,p.y-a.y-t*dy)};
+const ringCol=m=>{const t=clamp(m/2.5,0,1),a=t<.5?[[226,59,46],[255,210,63],t*2]:[[255,210,63],[61,220,132],(t-.5)*2];return`rgb(${a[0].map((v,j)=>Math.round(v+(a[1][j]-v)*a[2])).join(',')})`};
+const danger=r=>Math.exp(-Math.hypot(590-r.x,200-r.y)/140);
+let drag=null,sel=def[0],tick=0;
+const fmt=v=>(v>=0?'+':'−')+Math.abs(v).toFixed(1);
+const draw=t=>{
+ const mo=still.matches?0:1;
+ att.forEach(p=>{p.x=p.bx+mo*Math.sin(t/1400+p.ph)*10;p.y=p.by+mo*Math.cos(t/1700+p.ph)*8});
+ def.forEach(p=>{if(p!==drag){p.x=p.bx+mo*Math.sin(t/1200+p.ph)*9;p.y=p.by+mo*Math.cos(t/1500+p.ph)*9}});
+ const c=att[0],rec=att.slice(1),W=rec.reduce((s,r)=>s+danger(r),0);
+ def.forEach(d=>{d.tm=0;d.td=0});
+ let open=0;
+ rec.forEach((r,i)=>{const cl=def.filter(d=>segDist(d,c,r)<R);if(!cl.length)open++;
+  cl.forEach(d=>{d.tm+=10/rec.length/cl.length;d.td+=10*danger(r)/W/cl.length});
+  const l=lanes[i],shut=cl.length>0;l.setAttribute('x1',c.x);l.setAttribute('y1',c.y);l.setAttribute('x2',r.x);l.setAttribute('y2',r.y);
+  l.setAttribute('stroke',shut?'#ffffff40':'#fff');l.setAttribute('stroke-width',shut?2:3.5);l.setAttribute('stroke-dasharray',shut?'4 8':'none')});
+ const k=still.matches?1:.12;
+ def.forEach((d,i)=>{d.m+=(d.tm-d.m)*k;d.d+=(d.td-d.d)*k;
+  d.e=2.6*Math.exp(-Math.hypot(d.x-c.x,d.y-c.y)/240);
+  rings[i].setAttribute('cx',d.x);rings[i].setAttribute('cy',d.y);rings[i].setAttribute('stroke',ringCol(d.m));
+  const s=5+Math.min(d.d,4)*3.5,dx=d.x+36,dy=d.y+12-Math.min(d.d,4)*7;dias[i].setAttribute('points',`${dx},${dy-s} ${dx+s*.75},${dy} ${dx},${dy+s} ${dx-s*.75},${dy}`);
+  reach[i].setAttribute('cx',d.x);reach[i].setAttribute('cy',d.y);
+  dG[i].setAttribute('transform',`translate(${d.x} ${d.y})`)});
+ att.forEach((p,i)=>{aDots[i].setAttribute('cx',p.x);aDots[i].setAttribute('cy',p.y)});
+ document.getElementById('open').textContent=open;
+ if(tick++%6===0)saeEl.innerHTML=def.map(d=>`<div class="sae-r${d===sel?' on':''}" role="row"><b role="cell">#${d.n}</b><span class="m" role="cell">${fmt(d.m-d.e)} PP</span><span class="d" role="cell">${fmt(d.d-d.e)} PP</span></div>`).join('');
+};
+const loop=t=>{draw(t);requestAnimationFrame(loop)};
+requestAnimationFrame(loop);
+dG.forEach(el=>el.addEventListener('touchstart',e=>e.preventDefault(),{passive:false}));
+dG.forEach((el,i)=>el.addEventListener('pointerdown',e=>{drag=sel=def[i];el.style.cursor='grabbing';svg.setPointerCapture(e.pointerId);e.preventDefault()}));
+svg.addEventListener('pointermove',e=>{if(!drag)return;const p=toSvg(svg,e,600,400);drag.x=drag.bx=clamp(p.x,20,580);drag.y=drag.by=clamp(p.y,20,380)});
+const end=()=>{if(drag){dG[def.indexOf(drag)].style.cursor='grab';drag=null}};
+svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+}
+}
+</script>
 </body>
 </html>
