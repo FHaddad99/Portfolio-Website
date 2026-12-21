@@ -143,6 +143,7 @@ header nav a:hover{background:#ffffff14}
 .tl .when{font-size:14px;color:var(--soft);font-weight:600}
 .tl h3{margin:2px 0 6px}
 .tl .org{font-weight:600;margin-bottom:6px}
+.tl .lead-role{display:inline-block;margin:0 0 8px;padding:4px 12px;border-radius:999px;border:1px solid var(--coral);color:var(--coralInk);font-size:14px;font-weight:600;line-height:1.35}
 .tl p{color:var(--soft);margin:0}
 .hl{list-style:none;margin:0;padding:0;display:grid;gap:10px}.hl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding-top:10px;border-top:1px solid var(--rule)}.hl b{color:var(--coralInk)}
 
@@ -335,18 +336,18 @@ document.getElementById('cards').innerHTML=cards.map(c=>`<a class="card" href="$
  <div class="body"><span class="kind">${esc(c.kind)}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><div class="foot"><span class="go">${esc(c.go)} ↗</span><time>${esc(c.dt)}</time></div></div></a>`).join('');
 
 const tl=[
- {now:1,lg:'canada-basketball',w:'Sep 2025 to now',t:'Performance Analyst',o:'Canada Basketball',s:'Basketball',d:'Performance analysis for Canada Basketball.'},
- {lg:'raptors-905',fill:1,w:'Nov 2023 to Sep 2026',t:'Team Attendant and Statistician',o:'Raptors 905 (NBA G League)',s:'Basketball',d:'Built advanced statistical reports that supported the coaching staff on player development and tactics.'},
+ {now:1,lg:'canada-basketball',w:'Sep 2025 to now',t:'Performance Analyst',o:'Canada Basketball',s:'Basketball',d:'Captured video, performed baseline measurements for all junior academy players, and presented key insights to coaching staff.',r:'Lead Performance Analyst · U16 Women\'s National Team'},
+ {lg:'raptors-905',fill:1,w:'Nov 2023 to Sep 2026',t:'Team Attendant and Statistician',o:'Raptors 905 (NBA G League)',s:'Basketball',d:'Built advanced statistical reports that supported the coaching staff on player development and in-game strategy.'},
  {now:1,w:'Jul 2023 to now',t:'Football Analyst',o:'Freelance',s:'Football',d:'Independent football analysis and tooling in Python, including web scraping, data pipelines and Soccer Insights Lab.'},
  {now:1,lg:'ontario-soccer',w:'Apr 2023 to now',t:'Match Official',o:'Ontario Soccer',s:'Football',d:'2024 Erin Mills Soccer Club Match Official of the Year. Selected for the 2025 Top Rated Series Showcase Finals.'},
- {lg:'royal-york-fc',w:'Sep 2022 to Nov 2023',t:'Match Analyst and Technical Football Coach',o:'Royal York Football Club',s:'Football',d:'Match analysis and technical coaching.'}
+ {lg:'royal-york-fc',w:'Sep 2022 to Nov 2023',t:'Match Analyst and Technical Football Coach',o:'Royal York Football Club',s:'Football',d:'Pioneered the use of video and advanced data collection to create player development plans for the Royal York FC football school.'}
 ];
 const hl=[
  ['Judge','Syracuse University Sport Analytics Competition, basketball, 2026'],
  ['Competitor','SkillCorner × PySport Analytics Cup 2.0, football and basketball, 2026']
 ];
 document.getElementById('hl').innerHTML=hl.map(([r,t])=>`<li><b>${esc(r)}</b><span>${esc(t)}</span></li>`).join('');
-document.getElementById('tl').innerHTML=tl.map(x=>`<li class="${x.now?'now':''}"><div><div class="when">${esc(x.w)} · ${esc(x.s)}</div><h3>${esc(x.t)}</h3><div class="org">${esc(x.o)}</div><p>${esc(x.d)}</p></div>${x.lg?`<img class="logo${x.fill?' fill':''}" src="img/logo-${esc(x.lg)}.png" alt="${esc(x.o)} logo" loading="lazy">`:'<span class="logo mono" aria-hidden="true">FH</span>'}</li>`).join('');
+document.getElementById('tl').innerHTML=tl.map(x=>`<li class="${x.now?'now':''}"><div><div class="when">${esc(x.w)} · ${esc(x.s)}</div><h3>${esc(x.t)}</h3><div class="org">${esc(x.o)}</div>${x.r?`<div class="lead-role">${esc(x.r)}</div>`:''}<p>${esc(x.d)}</p></div>${x.lg?`<img class="logo${x.fill?' fill':''}" src="img/logo-${esc(x.lg)}.png" alt="${esc(x.o)} logo" loading="lazy">`:'<span class="logo mono" aria-hidden="true">FH</span>'}</li>`).join('');
 
 const kit=[
  ['Performance analysis',['Hudl Sportscode','Synergy Sports']],
