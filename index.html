@@ -149,7 +149,7 @@ header nav a:hover{background:#ffffff14}
 /* toolkit */
 .kit{background:var(--card)}
 .xp.band{padding-bottom:clamp(24px,3vw,40px)}.kit.band{padding-top:clamp(24px,3vw,40px)}
-.kit .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:24px}
+.kit .groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
 @media(max-width:520px){.kit .groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tool:last-child:nth-child(odd){grid-column:1/-1}}
 .tool{background:var(--bg);border:1px solid var(--rule);border-top:3px solid var(--coral);border-radius:14px;padding:18px 18px 10px;display:flex;flex-direction:column}
 .tool header{all:unset;display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-bottom:12px;margin-bottom:4px;border-bottom:1px solid var(--rule)}
@@ -353,7 +353,8 @@ const kit=[
  ['Languages',['Python','SQL','C++17','JavaScript','HTML & CSS']],
  ['Analysis',['pandas','NumPy','SciPy','scikit-learn','Jupyter']],
  ['Visualisation',['matplotlib','mplsoccer','D3','Power BI','Tableau']],
- ['Sports data',['SkillCorner tracking','StatsBomb events & 360','FBref','NBA & G League stats']]
+ ['Sports data',['SkillCorner tracking','StatsBomb events & 360','Wyscout','Opta','FBref','NBA & G League stats']],
+ ['Cloud',['AWS','Microsoft Azure']]
 ];
 document.getElementById('kit').innerHTML=kit.map(([h,l])=>`<div class="tool"><header><h3>${esc(h)}</h3><span>${l.length}</span></header><ul>${l.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
 
