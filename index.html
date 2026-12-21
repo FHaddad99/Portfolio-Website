@@ -418,5 +418,9 @@ svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
 }
 }
 </script>
+<script>
+/* open every link that leaves the page in a new tab; in-page menu links and email stay as they are */
+document.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');if(h.startsWith('#')||h.startsWith('mailto:'))return;a.target='_blank';a.rel='noopener noreferrer'});
+</script>
 </body>
 </html>
